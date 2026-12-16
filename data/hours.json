@@ -1,0 +1,19 @@
+{
+  "_howto": "Edit this one file to change hours. Days use 24h times in Central Time. Add dated closures or early closes under 'exceptions'. Set 'notice' to a short message to show a banner, or leave it empty.",
+  "timezone": "America/Chicago",
+  "weekly": {
+    "mon": { "open": "05:00", "close": "13:00" },
+    "tue": { "open": "05:00", "close": "13:00" },
+    "wed": { "open": "05:00", "close": "13:00" },
+    "thu": { "open": "05:00", "close": "13:00" },
+    "fri": { "open": "05:00", "close": "13:00" },
+    "sat": { "open": "05:00", "close": "13:00" },
+    "sun": { "open": "05:00", "close": "13:00" }
+  },
+  "exceptions": [
+    { "date": "2026-12-25", "closed": true, "label": "Christmas Day" },
+    { "date": "2027-01-01", "closed": true, "label": "New Year's Day" }
+  ],
+  "notice": "",
+  "soldOutNote": "We bake a set batch each morning. When the case is empty we may close early, so pre-order to lock in your dozen."
+}
